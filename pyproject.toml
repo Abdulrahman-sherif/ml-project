@@ -7,7 +7,11 @@ authors = [
     { name = "Abd-Elrahman Qasem", email = "abdo.qasemwk@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "jupyter>=1.1.1",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
 
 [project.scripts]
 ml-project = "ml_project:main"
