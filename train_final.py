@@ -25,17 +25,17 @@ X_train = prepare(train)
 X_test = prepare(test)
 
 pipelines = {
-    "logreg": Pipeline([
+    "LogisticRegression": Pipeline([
         ("dv", DictVectorizer(sparse=False)),
         ("scaler", StandardScaler()),
         ("model", LogisticRegression(max_iter=2000, class_weight="balanced")),
     ]),
-    "rf": Pipeline([
+    "RandomForest": Pipeline([
         ("dv", DictVectorizer(sparse=False)),
         ("model", RandomForestClassifier(n_estimators=300, min_samples_leaf=5,
                                          class_weight="balanced", random_state=42, n_jobs=-1)),
     ]),
-    "gb": Pipeline([
+    "GradientBoosting": Pipeline([
         ("dv", DictVectorizer(sparse=False)),
         ("model", GradientBoostingClassifier(random_state=42)),
     ]),
